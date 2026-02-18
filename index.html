@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For My Love Namrata ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to right, #ff758c, #ff7eb3);
+            font-family: Arial, sans-serif;
+            text-align: center;
+            height: 100vh;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            color: white;
+        }
+
+        h1 {
+            font-size: 40px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            padding: 15px 30px;
+            font-size: 20px;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            margin: 10px;
+            transition: 0.3s;
+        }
+
+        #yesBtn {
+            background-color: #28a745;
+            color: white;
+        }
+
+        #noBtn {
+            background-color: #dc3545;
+            color: white;
+            position: absolute;
+        }
+
+        #message {
+            font-size: 30px;
+            margin-top: 20px;
+            display: none;
+        }
+
+        .heart {
+            font-size: 50px;
+            animation: float 1s infinite alternate;
+        }
+
+        @keyframes float {
+            from { transform: translateY(0px); }
+            to { transform: translateY(-20px); }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Namrata ❤️<br>Do you love me?</h1>
+
+    <div>
+        <button class="btn" id="yesBtn" onclick="showLove()">Yes 💖</button>
+        <button class="btn" id="noBtn" onmouseover="moveButton()">No 😜</button>
+    </div>
+
+    <div id="message">
+        <div class="heart">❤️ ❤️ ❤️</div>
+        <p>Yayyy!!! Congratulations Namrata 💕<br>
+        You are officially stuck with Sahablal forever 😘</p>
+    </div>
+
+    <script>
+        function showLove() {
+            document.getElementById("message").style.display = "block";
+        }
+
+        function moveButton() {
+            var noBtn = document.getElementById("noBtn");
+            var x = Math.random() * (window.innerWidth - 100);
+            var y = Math.random() * (window.innerHeight - 50);
+            noBtn.style.left = x + "px";
+            noBtn.style.top = y + "px";
+        }
+    </script>
+
+</body>
+</html>
